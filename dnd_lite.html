@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DND Lite</title>
+    <link href="style.css" rel="stylesheet">
+    <script src="script.js" defer></script>
+
+</head>
+<body>
+
+<div class="page">
+    <div class="column">
+        <div class="basic-box stat-box">
+            <h2 class="basic-title stat-title">Stats</h2>
+
+            <div class="basic-list stat-list" id="stat-list"></div>
+        </div>
+    
+        <div class="basic-box affinity-box">
+            <h2 class="basic-title affinity-title">Affinities</h2>
+
+            <div class="basic-list affinity-list" id="affinity-list"></div>
+        </div>
+
+        <div class="basic-box value-box">
+            <h2 class="basic-title value-title">Values</h2>
+
+            <div class="basic-list value-list" id="value-list"></div>
+        </div>
+    </div>
+
+    <div class="column">
+       <div class="basic-box damage-calc-box">
+            <h2 class="basic-title calculator-title">Damage Calculator</h2>
+
+            <div class="basic-list">
+                <div class="basic-row damage-calc-row">
+                    <label for="damage-type-select">Damage Type:</label>
+                        <select name="damage-type" id="damage-type-select">
+                        <option value="melee">Melee</option>
+                        <option value="ranged">Ranged</option>
+                        <option value="magic">Magic</option>
+                        <option value="elemental">Elemental</option>
+                        </select>
+                </div>
+
+                <div class="basic-row damage-calc-row">
+                    <label for="base_dmg_input">Base Damage:</label>
+                        <input type="number" id="base_dmg_input" placeholder="0" min="0">
+                </div>
+
+                <div class="basic-row damage-calc-row">
+                    <label for="dice_input">Dice:</label>
+                        <input type="number" id="dice_input" placeholder="0" min="0">
+                </div>
+                
+                <div class="basic-row damage-calc-row">
+                    <label for="crit_input">Crit:</label>
+                        <input type="checkbox" id="crit_input">
+                </div>
+
+                <div class="basic-row damage-calc-row">
+                    <label for="bonus_input">Bonus:</label>
+                        <input type="number" id="bonus_input", placeholder="0">
+                </div>
+
+                <div class="basic-button-row damage-calc-button-row basic-row">
+                    <button type="button" id="button_calc">Calculate</button>
+                </div>
+
+                <div class="basic-highlight-row basic-row">
+                    <span id="calc_result">Result: None</span>
+                </div>
+
+            </div>
+       </div> 
+
+       <div class="basic-box item-box">
+            <h2 class="basic-title item-title">Items</h2>
+
+            <div class="basic-list item-list" id="item-list"></div>
+       </div>
+
+    </div>
+
+
+</div>
+
+
+
+</body>
+</html>

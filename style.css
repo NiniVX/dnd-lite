@@ -1,0 +1,327 @@
+:root {
+    --bg-color: #e9aaaa;
+    --box-color: aquamarine;
+    --box-border: black;
+    --box-shadow: black;
+    --input-color: aqua;
+    --accent-color: blue;
+    --fixed-value-color: #50e3d7;
+    --fixed-value-border: #13a095;
+    --fixed-box-color: #8be9e1;
+    --warn-border: #c28c10;
+    --warn-color: #e9c65d;
+    --warn-text: #68510a;
+    --enabled-color: #34a276;
+    --enabled-color: #46e6a6;
+    --disabled-color: #b8ecef;
+    --disabled-border:#87b1b4f;
+    --remove-color: red;
+    --remove-border: #891c1c;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    background-color: var(--bg-color);
+}
+
+.page {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin: 2rem;
+
+}
+
+.column {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+@media (max-width: 700px) {
+    .page {
+        grid-template-columns: 1fr;
+    }
+}
+
+.basic-box {
+    max-width: 350px;
+    margin: 0;
+    padding: 1rem;
+    background-color: var(--box-color);
+    border: 2px solid var(--box-border);
+    border-radius: 10px;
+    box-shadow:0.2rem 0.2rem 5px var(--box-shadow) ;
+}
+
+.basic-sub-box {
+    max-width: 350px;
+    margin: 0;
+    padding: 1rem;
+    background-color: var(--box-color);
+    border: 2px solid var(--box-border);
+    border-radius: 10px;
+    box-shadow:0.02rem 0.02rem 5px var(--box-shadow) ;
+}
+
+
+.value-box {
+    background-color: var(--fixed-box-color);   
+}
+
+.basic-title {
+    margin: 0 0 1rem;
+    font-size: 1.25rem;
+}
+
+.basic-sub-title {
+    margin-top: 1rem;
+    margin-bottom: 0rem;
+    margin-left: 0.5rem;
+    font-size: 1rem;
+}
+
+.basic-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.basic-row {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.basic-button-row {
+    justify-content: center;
+}
+
+.basic-highlight-row {
+    justify-content: center;
+}
+
+.stat-row label, .damage-calc-row label {
+    width: 6.5rem;
+}
+
+.affinity-row label {
+    width: 12rem;
+}
+
+.value-row label {
+    width: 11.3rem;
+    margin-left: 0.7rem;
+}
+
+.editor-row label {
+    width: 7rem;
+}
+
+.value-span {
+    text-align: center;
+    width: 2.25rem;
+    padding: 0.25rem;
+    border: 1px solid var(--fixed-value-border);
+    border-radius: 5px;
+    background-color: var(--fixed-value-color);
+}
+
+.basic-warning {
+    width: auto;
+    height: 1.5rem;
+    text-align: center;
+    border: 1px solid var(--warn-border);
+    border-radius: 5px;
+    background-color: var(--warn-color);
+    margin-top: 1rem;
+}
+.basic-warning {
+        color: var(--warn-text);
+}
+
+.basic-row input {
+    text-align: center;
+    width: 2.25rem;
+    padding: 0.25rem;
+    border: 1px solid var(--accent-color);
+    border-radius: 5px;
+    background-color: var(--input-color);
+    appearance: textfield;
+    -moz-appearance: textfield;
+}
+.basic-row input::-webkit-inner-spin-button,
+.basic-row input::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.basic-row select {
+    text-align: center;
+    width: 6rem;
+    padding: 0.25rem;
+    border: 1px solid var(--accent-color);
+    border-radius: 5px;
+    background-color: var(--input-color);
+}
+
+.damage-calc-row input {
+    width: 6rem;
+}
+
+.damage-calc-row input[type="checkbox"] {
+    appearance: none;
+    width: 6rem;
+    height: 1.5rem;
+    border: 1px solid var(--accent-color);
+    border-radius: 5px;
+    background-color: var(--input-color);
+    margin: 0;
+}
+
+.basic-row input[type="text"] {
+        width: 10rem;
+}
+
+.damage-calc-row input[type="checkbox"]:checked {
+    background-color: green;
+}
+
+.basic-button-row button {
+    width: 17rem;
+    height: 1.5rem;
+    border: 1px solid var(--accent-color);
+    border-radius: 5px;
+    background-color: var(--input-color);
+    margin-top: 1rem;
+}
+
+.basic-button-row button:active {
+    background-color: green;
+    transition: background-color 0.5s;
+}
+
+.basic-highlight-row span {
+    width: 17rem;
+    height: 1.5rem;
+    border: 1px solid var(--fixed-value-border);
+    border-radius: 5px;
+    background-color: var(--fixed-value-color);
+    text-align: center;
+
+}
+
+.disabled-item {
+    background-color: var(--disabled-color);
+}
+
+.enabled-item {
+    background-color: var(--enabled-color);
+}
+
+.basic-sub-box h4 {
+    margin-top: 0;
+    margin-bottom: 0.25rem;
+}
+
+.item-bonus-row {
+    margin-left: 0.25rem;
+}
+
+.remove-button-row button {
+    background-color: var(--remove-color);
+    border-color: var(--remove-border);
+    margin-top: 0.5rem;
+}
+
+.equip-button-row button {
+    background-color: var(--enabled-color);
+    border-color: var(--enabled-border);
+}
+
+.unequip-button-row button {
+    background-color: var(--disabled-color);
+    border-color: var(--disabled-border);
+}
+
+.cancle-button-row button {
+    background-color: var(--warn-color);
+    border-color: var(--warn-border);
+    margin-top: 0rem;
+}
+
+.item-divider {
+    border-top: 1px solid var(--box-border);
+    margin: 0.5rem 0;
+}
+
+.adder-button-row button {
+    margin-top: 0rem;
+    height: 3rem;
+    width: 100%;
+    font-size: larger;
+    border: 0;
+    border-radius: 10px;
+}
+
+
+.adder-box {
+    margin: 0;
+    padding: 0;
+}
+
+.editor-box {
+    padding: 1rem;
+    height: 100%;
+    width: 100%;
+    background-color: var(--fixed-value-color);
+    border-radius: 10px;
+}
+
+.basic-selector-row label {
+    width: 4rem;
+}
+
+.basic-selector-row button {
+    width: 1.5rem;
+    height: 1.5rem;
+    border: 1px solid var(--accent-color);
+    border-radius: 5px;
+    background-color: var(--input-color);
+    margin-top: 0rem;
+}
+
+.basic-selector-row select {
+    width: 10rem;
+}
+
+#itemDiceInput {
+    text-align: center;
+    width: 2.25rem;
+    padding: 0.25rem;
+    border: 1px solid var(--accent-color);
+    border-radius: 5px;
+    background-color: var(--input-color);
+    appearance: textfield;
+    -moz-appearance: textfield;
+}
+
+.pendingBonuses-list button {
+    width: 1.5rem;
+    height: 1.5rem;
+    border: 1px solid var(--accent-color);
+    border-radius: 5px;
+    background-color: var(--input-color);
+    margin-top: 0rem;
+}
+
+.pendingBonuses-list span {
+    width: 17rem;
+    height: 1.5rem;
+    border: 1px solid var(--fixed-value-border);
+    border-radius: 5px;
+    background-color: var(--fixed-value-border);
+    text-align: center;
+}
